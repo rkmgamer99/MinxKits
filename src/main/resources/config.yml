@@ -1,0 +1,155 @@
+# ========================================================
+#                CUSTOM BRANDING & DESIGN
+#  Change your server/plugin name & colors right here!
+#  Supports normal colors (&a, &b, &l) & Hex (&#FF55AA)
+# ========================================================
+branding:
+  plugin-name: "Minx Kits"
+  prefix: "&#00D2FF&lMinxKits &8» &7"
+
+gui:
+  title: "&#00D2FF&l      Minx Kits"
+  preview-title: "&8Preview: {kit}"
+  size: 27
+  filler-material: GRAY_STAINED_GLASS_PANE
+
+messages:
+  claimed: "&aYou successfully claimed the {kit} &akit!"
+  no-permission: "&cYou need permission &e{perm} &cto claim this kit!"
+  on-cooldown: "&cYou must wait &e{time} &cbefore claiming this kit again!"
+  inventory-full: "&eYour inventory was full! Extra items dropped at your feet."
+  reloaded: "&aConfiguration reloaded successfully!"
+  kit-saved: "&aSaved your current inventory into kit &e{kit}&a!"
+  kit-deleted: "&cDeleted kit &e{kit}&c!"
+  kit-not-found: "&cKit &e{kit} &cnot found!"
+
+# ========================================================
+#                    KITS CONFIGURATION
+#  Format: MATERIAL:AMOUNT:ENCHANT=LEVEL,ENCHANT=LEVEL
+#  LuckPerms Permission: /lp group <rank> permission set <perm> true
+# ========================================================
+kits:
+  starter:
+    slot: 10
+    icon: WHITE_SHULKER_BOX
+    display-name: "&f&lSTARTER Kit"
+    permission: "minxkits.starter"
+    cooldown: 604800 # 7 Days
+    lore:
+      - "&7Perfect kit for new members!"
+      - "&7Iron Gear, Food & Farming items."
+    items:
+      - "IRON_HELMET:1:PROTECTION=2,UNBREAKING=2"
+      - "IRON_CHESTPLATE:1:PROTECTION=2,UNBREAKING=2"
+      - "IRON_LEGGINGS:1:PROTECTION=2,UNBREAKING=2"
+      - "IRON_BOOTS:1:PROTECTION=2,UNBREAKING=2"
+      - "IRON_SWORD:1:SHARPNESS=2,LOOTING=1,UNBREAKING=1"
+      - "IRON_PICKAXE:1:EFFICIENCY=2,FORTUNE=1,UNBREAKING=1"
+      - "IRON_AXE:1:EFFICIENCY=2,UNBREAKING=1"
+      - "IRON_SHOVEL:1:EFFICIENCY=2,UNBREAKING=1"
+      - "IRON_HOE:1:UNBREAKING=1"
+      - "COOKED_PORKCHOP:16"
+      - "GOLDEN_APPLE:2"
+      - "CACTUS:16"
+      - "SUGAR_CANE:16"
+      - "BAMBOO:16"
+
+  pro:
+    slot: 12
+    icon: BLUE_SHULKER_BOX
+    display-name: "&9&lPRO Kit"
+    permission: "minxkits.pro"
+    cooldown: 604800 # 7 Days
+    lore:
+      - "&7Exclusive kit for &9PRO &7rank!"
+      - "&7Diamond Gear, Totems & Gapples."
+    items:
+      - "DIAMOND_HELMET:1:PROTECTION=4,UNBREAKING=3,MENDING=1"
+      - "DIAMOND_CHESTPLATE:1:PROTECTION=4,UNBREAKING=3,MENDING=1"
+      - "DIAMOND_LEGGINGS:1:PROTECTION=4,UNBREAKING=3,MENDING=1"
+      - "DIAMOND_BOOTS:1:PROTECTION=4,UNBREAKING=3,MENDING=1"
+      - "DIAMOND_SWORD:1:SHARPNESS=4,LOOTING=2,FIRE_ASPECT=2,UNBREAKING=3,MENDING=1"
+      - "DIAMOND_PICKAXE:1:EFFICIENCY=4,FORTUNE=2,UNBREAKING=3,MENDING=1"
+      - "DIAMOND_AXE:1:EFFICIENCY=4,UNBREAKING=3,MENDING=1"
+      - "DIAMOND_SHOVEL:1:EFFICIENCY=4,UNBREAKING=3,MENDING=1"
+      - "DIAMOND_HOE:1:UNBREAKING=3,MENDING=1"
+      - "COOKED_PORKCHOP:64"
+      - "GOLDEN_APPLE:6"
+      - "ENCHANTED_GOLDEN_APPLE:1"
+      - "ENDER_PEARL:16"
+      - "TOTEM_OF_UNDYING:2"
+
+  legend:
+    slot: 13
+    icon: PURPLE_SHULKER_BOX
+    display-name: "&5&lLEGEND Kit"
+    permission: "minxkits.legend"
+    cooldown: 604800 # 7 Days
+    lore:
+      - "&7Exclusive kit for &5LEGEND &7rank!"
+      - "&7Maxed Vanilla Netherite Gear."
+    items:
+      - "NETHERITE_HELMET:1:PROTECTION=4,UNBREAKING=3,MENDING=1"
+      - "NETHERITE_CHESTPLATE:1:PROTECTION=4,UNBREAKING=3,MENDING=1"
+      - "NETHERITE_LEGGINGS:1:PROTECTION=4,UNBREAKING=3,MENDING=1"
+      - "NETHERITE_BOOTS:1:PROTECTION=4,UNBREAKING=3,MENDING=1"
+      - "NETHERITE_SWORD:1:SHARPNESS=5,LOOTING=3,FIRE_ASPECT=2,UNBREAKING=3,MENDING=1"
+      - "NETHERITE_PICKAXE:1:EFFICIENCY=5,FORTUNE=3,UNBREAKING=3,MENDING=1"
+      - "NETHERITE_AXE:1:EFFICIENCY=5,UNBREAKING=3,MENDING=1"
+      - "NETHERITE_SHOVEL:1:EFFICIENCY=5,UNBREAKING=3,MENDING=1"
+      - "NETHERITE_HOE:1:EFFICIENCY=5,UNBREAKING=3,MENDING=1"
+      - "COOKED_PORKCHOP:64"
+      - "GOLDEN_APPLE:12"
+      - "ENCHANTED_GOLDEN_APPLE:3"
+      - "ENDER_PEARL:16"
+      - "TOTEM_OF_UNDYING:3"
+
+  immortal:
+    slot: 14
+    icon: ORANGE_SHULKER_BOX
+    display-name: "&6&lIMMORTAL Kit"
+    permission: "minxkits.immortal"
+    cooldown: 604800 # 7 Days
+    lore:
+      - "&7Exclusive kit for &6IMMORTAL &7rank!"
+      - "&7Upgraded Netherite (Prot V / Sharp VI)."
+    items:
+      - "NETHERITE_HELMET:1:PROTECTION=5,UNBREAKING=4,MENDING=1"
+      - "NETHERITE_CHESTPLATE:1:PROTECTION=5,UNBREAKING=4,MENDING=1"
+      - "NETHERITE_LEGGINGS:1:PROTECTION=5,UNBREAKING=4,MENDING=1"
+      - "NETHERITE_BOOTS:1:PROTECTION=5,UNBREAKING=4,MENDING=1"
+      - "NETHERITE_SWORD:1:SHARPNESS=6,LOOTING=4,FIRE_ASPECT=3,UNBREAKING=4,MENDING=1"
+      - "NETHERITE_PICKAXE:1:EFFICIENCY=6,FORTUNE=4,UNBREAKING=4,MENDING=1"
+      - "NETHERITE_AXE:1:EFFICIENCY=6,UNBREAKING=4,MENDING=1"
+      - "NETHERITE_SHOVEL:1:EFFICIENCY=6,UNBREAKING=4,MENDING=1"
+      - "NETHERITE_HOE:1:EFFICIENCY=6,UNBREAKING=4,MENDING=1"
+      - "COOKED_PORKCHOP:64"
+      - "GOLDEN_APPLE:24"
+      - "ENCHANTED_GOLDEN_APPLE:6"
+      - "ENDER_PEARL:16"
+      - "TOTEM_OF_UNDYING:4"
+
+  supreme:
+    slot: 16
+    icon: RED_SHULKER_BOX
+    display-name: "&c&lSUPREME Kit"
+    permission: "minxkits.supreme"
+    cooldown: 604800 # 7 Days
+    lore:
+      - "&7Ultimate God kit for &cSUPREME &7rank!"
+      - "&7All Level VII Netherite Gear!"
+    items:
+      - "NETHERITE_HELMET:1:PROTECTION=7,UNBREAKING=7,MENDING=1"
+      - "NETHERITE_CHESTPLATE:1:PROTECTION=7,UNBREAKING=7,MENDING=1"
+      - "NETHERITE_LEGGINGS:1:PROTECTION=7,UNBREAKING=7,MENDING=1"
+      - "NETHERITE_BOOTS:1:PROTECTION=7,UNBREAKING=7,MENDING=1"
+      - "NETHERITE_SWORD:1:SHARPNESS=7,LOOTING=7,FIRE_ASPECT=7,UNBREAKING=7,MENDING=1"
+      - "NETHERITE_PICKAXE:1:EFFICIENCY=7,FORTUNE=7,UNBREAKING=7,MENDING=1"
+      - "NETHERITE_AXE:1:EFFICIENCY=7,UNBREAKING=7,MENDING=1"
+      - "NETHERITE_SHOVEL:1:EFFICIENCY=7,UNBREAKING=7,MENDING=1"
+      - "NETHERITE_HOE:1:EFFICIENCY=7,UNBREAKING=7,MENDING=1"
+      - "COOKED_PORKCHOP:64"
+      - "GOLDEN_APPLE:64"
+      - "ENCHANTED_GOLDEN_APPLE:16"
+      - "ENDER_PEARL:16"
+      - "TOTEM_OF_UNDYING:6"
