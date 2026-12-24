@@ -1,0 +1,33 @@
+name: MinxKits
+version: 1.0.0
+main: com.minxsmp.minxkits.MinxKitsPlugin
+api-version: '1.21'
+author: MinxSMP
+description: Custom rank-based kit plugin with 27-slot Shulker Box GUI and LuckPerms integration.
+softdepend: [LuckPerms]
+
+commands:
+  kit:
+    description: Open the MinxKits GUI or manage kits
+    usage: /kit [setitems <kit>|reload]
+    aliases: [kits]
+
+permissions:
+  minxkits.admin:
+    description: Allows creating/editing kit items and reloading the plugin
+    default: op
+  minxkits.starter:
+    description: Access to Starter kit
+    default: true
+  minxkits.pro:
+    description: Access to Pro kit
+    default: op
+  minxkits.legend:
+    description: Access to Legend kit
+    default: op
+  minxkits.immortal:
+    description: Access to Immortal kit
+    default: op
+  minxkits.supreme:
+    description: Access to Supreme kit
+    default: op
